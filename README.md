@@ -164,7 +164,7 @@ License:
 
 ### <012> opengl_012_shadering
 [OpenGL学习例子012: opengl_012_shadering 各种类型Shader使用集合](https://zhuanlan.zhihu.com/p/2112922296583196700)
-* sample012: OpenGL Vertex Shader, TESC Shader, TESE Shader, Geometry Shader, Pixel Shader, Compute Shader usage
+* sample012: OpenGL Vertex Shader, TESC Shader, TESE Shader, Geometry Shader, Fragment Shader, Compute Shader usage
 
 ![image](https://github.com/LostPeter/LostPeterOpenGL/blob/main/Images/opengl_012_shadering.png)
 
